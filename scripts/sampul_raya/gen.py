@@ -198,9 +198,10 @@ def back():
     s+=f'<rect x="{cx-25}" y="117.6" width="50" height="7.6" rx="3.8" fill="none" stroke="#B9792F" stroke-width=".35"/>'
     gl=''.join(path(d,'none',BR,.24) for d in('M-1.9,0H1.9','M0,-1.9V1.9','M-1.65,-1H1.65','M-1.65,1H1.65'))+f'<circle r="1.9" fill="none" stroke="{BR}" stroke-width=".28"/><ellipse rx=".95" ry="1.9" fill="none" stroke="{BR}" stroke-width=".24"/>'
     s+=at(gl,cx-19,121.4)+text(cx+2.6,122.6,'www.skynaraclinic.com',3.6,'Josefin Sans',BR,.06,400)
+    s+=text(cx,130.9,'@skynaraclinicseremban',3.3,'Josefin Sans',BR,.06,600)
     for i,n in enumerate(('instagram','FB','tiktok')):
         d='M14.5,24V13.6h3.5l.55-4.1H14.5V6.9c0-1.2.33-2 2-2h2.15V1.23C18.3,1.18 17,1.07 15.55,1.07c-3.1,0-5.22,1.9-5.22,5.37V9.5H6.8v4.1h3.53V24Z' if n=='FB' else icon(n)
-        s+=g(f'<path d="{d}" fill="{BR}"/>',f'translate({F(cx-2.2+(i-1)*10)} 129.2) scale({4.4/24})')
+        s+=g(f'<path d="{d}" fill="{BR}"/>',f'translate({F(cx-2.2+(i-1)*10)} 133.6) scale({4.4/24})')
     # bottom ornament, baseline 161.4
     def side():
         q=path(f'M0,-1.5C5,-1.2 9,-9.5 17,-9C24,-8.6 27,-3.5 33.6,-.4','none','#B9792F',.55)

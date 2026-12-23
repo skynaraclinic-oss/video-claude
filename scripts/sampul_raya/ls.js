@@ -1,3 +1,2 @@
-const {chromium}=require('playwright');const n=require('./layers.json').length;(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:652,height:732},deviceScaleFactor:6.25});
-for(const k of [...Array(n).keys(),'all']){await p.goto('file://'+process.cwd()+`/L${k}.html`);await p.evaluate(()=>document.fonts.ready);await p.screenshot({path:`L${k}.png`,omitBackground:true})}
+const {chromium}=require('playwright');const n=require('./layers.json').length;(async()=>{const b=await chromium.launch();const q=[...Array(n).keys(),'all'];await Promise.all([1,2,3,4].map(async()=>{const p=await b.newPage({viewport:{width:652,height:732},deviceScaleFactor:6.25});let k;while((k=q.shift())!==undefined){await p.goto('file://'+process.cwd()+`/L${k}.html`);await p.evaluate(()=>document.fonts.ready);await p.screenshot({path:`L${k}.png`,omitBackground:true})}}))
 await b.close()})()

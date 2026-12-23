@@ -5,7 +5,7 @@ const BR={r:0x5B,g:0x35,b:0x17},GO={r:0xB9,g:0x79,b:0x2F};
 const tag='AESTHETIC \u00a0·\u00a0 DERMATOLOGY \u00a0·\u00a0 GENERAL MEDICINE';
 const T={tagF:[tag,80+39.75,25+56,1.98,'JosefinSansThin-SemiBold',BR,66],tagB:[tag,40.25,107.4,1.98,'JosefinSansThin-SemiBold',BR,66],
 salam:['Salam',80+37.25,99,15.5,'AlexBrush-Regular',GO,0],aidil:['Aidilfitri',80+39.15,111.6,16.6,'AlexBrush-Regular',GO,0],
-maaf:['MAAF ZAHIR & BATIN',119.75,122,3.3,'JosefinSansThin-SemiBold',BR,127],web:['www.skynaraclinic.com',42.85,122.6,3.6,'JosefinSansThin-Regular',BR,17]};
+maaf:['MAAF ZAHIR & BATIN',119.75,122,3.3,'JosefinSansThin-SemiBold',BR,127],ig:['@skynaraclinicseremban',40.25,130.9,3.3,'JosefinSansThin-SemiBold',BR,18],web:['www.skynaraclinic.com',42.85,122.6,3.6,'JosefinSansThin-Regular',BR,17]};
 const groups={};
 meta.forEach(([g,n,l,t,r,b],i)=>{const o={left:l,top:t,imageData:{width:r-l,height:b-t,data:raw(`L${i}.raw`)}};let gold=true;
  if(n.startsWith('T:')){const [s,x,y,z,f,c,tr]=T[n.slice(2)];gold=c===GO;o.name='TEKS '+s.replace(/\u00a0/g,'');
